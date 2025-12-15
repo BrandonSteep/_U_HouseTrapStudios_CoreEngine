@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e6ae7cb846e0b64a98e1a1bf8bc76ad, type: 3}
+  m_Name: ControllerSettings_Default
+  m_EditorClassIdentifier: 
+  walkSpeedMultiplier: 5
+  airSpeedMultiplier: 2
+  cameraClamp: {x: -90, y: 90}
+  jumpForce: 12.5
+  betterJumpEnabled: 1
+  jumpCooldown: 0.15
+  fallMultiplier: 5
+  lowJumpMultiplier: 5
+  coyoteTime: 0.1
+  bufferTime: 0.1
+  interactionDistance: 2.25
+  throwForce: 7.5
